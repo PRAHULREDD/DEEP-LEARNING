@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Ignore the older copied structure and keep the cleaned GitHub-ready layout
+experiments/
